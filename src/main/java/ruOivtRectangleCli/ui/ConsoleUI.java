@@ -25,9 +25,9 @@ public class ConsoleUI {
     // шапка и ввод параметров
 
     private void printHeader() {
-        System.out.println("=================================");
+    	
         System.out.println("   Rectangle CLI Calculator");
-        System.out.println("=================================");
+        System.out.println("*==================================*");
     }
 
     private void readRectangle() {
